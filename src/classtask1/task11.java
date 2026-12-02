@@ -1,0 +1,26 @@
+package classtask1;
+
+import java.util.Scanner;
+
+public class task11 {
+
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		
+		System.out.println("enter a number");
+		int num=sc.nextInt();
+		int count=0;
+		
+		for(int i=1;i<=num;i++)
+		{
+			if(num%i==0)
+				count++;
+		}
+		
+		if(num>1 && count==2)
+			System.out.println("Prime number");
+		else
+			System.out.println("Not a prime number");
+
+	}
+}
